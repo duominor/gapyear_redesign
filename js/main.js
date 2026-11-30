@@ -134,7 +134,7 @@ const countryGuide = document.querySelector(".country_guide");
 
 // 대륙별 지도 이미지
 const regionMapSources = {
-    europe: "./img/europe_map.svg",
+    europe: "./img/europe_map_2.svg",
     asia: "./img/asia_map_1.svg",
     north_america: "./img/n_america_map.svg",
     south_america: "./img/s_america_map.svg",
@@ -144,9 +144,9 @@ const regionMapSources = {
 
 // 대륙별 지도 이미지 - 1200px 이하
 const regionMapMobileSources = {
-    europe: "./img/europe_map_mobile.svg",
+    europe: "./img/europe_map_mobile_1.svg",
     asia: "./img/asia_map_1_mobile.svg",
-    north_america: "./img/n_america_map_mobile.svg",
+    north_america: "./img/n_america_map_mobile_1.svg",
     south_america: "./img/s_america_map_mobile.svg",
     oceania: "./img/oceania_map_mobile.svg",
     africa: "./img/africa_map_mobile.svg"
@@ -923,9 +923,8 @@ projectDetailClose.addEventListener("click", function(){
 
 
 
-// ========================================
 // 모바일 국가카드 스와이프
-// ========================================
+
 
 const countrySwipeCard =
     document.querySelector(".country_card");
