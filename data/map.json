@@ -203,7 +203,7 @@
           "countryEn": "United Kingdom",
           "featured": true,
           "position": {
-            "left": "23%",
+            "left": "22%",
             "top": "52%"
           },
           "card": {
@@ -471,8 +471,8 @@
           "countryEn": "Ireland",
           "featured": false,
           "position": {
-            "left": "18%",
-            "top": "49%"
+            "left": "17%",
+            "top": "49.5%"
           },
           "card": {
             "cities": [
@@ -548,7 +548,7 @@
   "featured": false,
 
   "position": {
-    "left": "13%",
+    "left": "11.5%",
     "top": "25%"
   },
 
@@ -1027,7 +1027,7 @@
           "countryEn": "United States",
           "featured": true,
           "position": {
-            "left": "32.5%",
+            "left": "45%",
             "top": "56%"
           },
           "card": {
@@ -1088,7 +1088,7 @@
           "countryEn": "Canada",
           "featured": true,
           "position": {
-            "left": "32.5%",
+            "left": "45%",
             "top": "39.5%"
           },
           "card": {
@@ -1144,7 +1144,7 @@
           "countryEn": "Costa Rica",
           "featured": false,
           "position": {
-            "left": "37.6%",
+            "left": "51.5%",
             "top": "92.3%"
           },
           "card": {
